@@ -28,7 +28,7 @@
 ```bash
 python -m pip install -r requirements.txt
 ```
-##复现步骤
+## 复现步骤
 1. 完整检查（数值参考 + 十案例检索）
 ```bash
 python -B test.py --check
@@ -73,7 +73,7 @@ python -B test.py --text "a basketball player" --output results
 图片、caption/headline 和 results.json 保存到 results/text/。
 
 
-##数据与范围说明
+## 数据与范围说明
 根目录 data.csv 保留 20,000 条原始记录；本包只附 10 个演示案例的图片与特征
 十案例用于代码正确性核对，不代表完整数据集准确率
 运行时不联网
